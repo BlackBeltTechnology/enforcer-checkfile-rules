@@ -66,7 +66,7 @@ This is a single-module project (no Maven submodules).
 
 ### Build & Quality
 - **Maven 3.9.4** with Maven Wrapper
-- **JaCoCo** 0.8.12 — code coverage
+- **JaCoCo** 0.8.16 — code coverage
 - **maven-invoker-plugin** 3.6.0 — integration testing
 - **flatten-maven-plugin** 1.3.0 — CI-friendly `${revision}` versioning
 - **SLF4J** 2.0.16 + **Logback** 1.5.12 — logging (provided scope)
