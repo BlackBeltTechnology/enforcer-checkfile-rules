@@ -1,0 +1,22 @@
+[
+  {
+    "path": "src/it/RequireFilesContent/content-found/src/foo",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "src/it/RequireFilesContent/content-not-found/src/foo",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "src/it/RequireFilesContent/content-not-specified/src/foo",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "src/it/RequireGlobMatches/glob-matches/src/foo",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "src/it/RequireGlobMatches/glob-not-matches/src/foo",
+    "reason": "Test data: input or expected output that tests read or compare"
+  }
+]
